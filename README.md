@@ -311,8 +311,4 @@ Adventures
 * GW2 Wiki :: [https://wiki.guildwars2.com/wiki/User:Lady_Elyssa](https://wiki.guildwars2.com/wiki/User:Lady_Elyssa)
  
 ### ArenaNet Partner ###
-You can Buy Guild Wars 2 using these links:
-* BUY Guild Wars 2 Expansion: https://guildwars2.go2cloud.org/aff_c?offer_id=34&aff_id=718
-* Free to Play Link: https://guildwars2.go2cloud.org/aff_c?offer_id=19&aff_id=718
-
-<img width="300" height="60" alt="image" src="https://github.com/user-attachments/assets/dac2cf8d-5162-44c2-af97-bad05aaf91cc"/>
+As of today, I have stepped down as an ArenaNet Partner, it has been an experience and thank you to ArenaNet for the opportunity and a peek behind the curtain.
