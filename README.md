@@ -1,9 +1,3 @@
-## Contact ##
-* GW2 :: Lady Elyssa.2469
-* GW2 Wiki  :: [https://wiki.guildwars2.com/wiki/User:Lady_Elyssa](https://wiki.guildwars2.com/wiki/User:Lady_Elyssa)
-* Lady Elyssa's Discord for Guild Wars 2 :: [https://discord.gg/t6jMb6qgjB](https://discord.gg/t6jMb6qgjB)
-* Metallis Marker-mancy (MMM) Discord :: [https://discord.gg/p6Ec9q6P8z](https://discord.gg/p6Ec9q6P8z)
-
 ## Content Sharing ##
 
 I am happy for people to use any of my trails and markers for their own GW2 projects and just ask that I am attributed accordingly. Please do contact me to let me know as I would also be happy to link to your project.
@@ -305,10 +299,3 @@ Adventures
 ### Latest Pack Direct Download Link: ###
 * [LadyElyssa.taco](https://github.com/LadyElyssa/LadyElyssaTacoTrails/releases/latest/download/LadyElyssa.taco)
 
-### Want to know more? ### 
-* GW2 :: Lady Elyssa.2469
-* Discord :: [https://discord.gg/XwAqz6jCdv](https://discord.gg/XwAqz6jCdv)
-* GW2 Wiki :: [https://wiki.guildwars2.com/wiki/User:Lady_Elyssa](https://wiki.guildwars2.com/wiki/User:Lady_Elyssa)
- 
-### ArenaNet Partner ###
-As of today, I have stepped down as an ArenaNet Partner, it has been an experience and thank you to ArenaNet for the opportunity and a peek behind the curtain.
